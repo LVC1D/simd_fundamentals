@@ -1,0 +1,11 @@
+[package]
+name = "week6-simd-fundamentals"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+criterion = {workspace = true}
+
+[[bench]]
+name = "simd_bench"
+harness = false
